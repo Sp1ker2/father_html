@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        nav {
+            width: 100%;
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(10px);
+            padding: 16px 32px;
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+        }
+        nav a {
+            color: #a78bfa;
+            text-decoration: none;
+            font-size: 18px;
+            transition: color 0.3s;
+        }
+        nav a:hover { color: #fff; }
+        .content {
+            margin-top: 100px;
+            text-align: center;
+            padding: 0 20px;
+            max-width: 700px;
+        }
+        .content h1 {
+            font-size: 42px;
+            margin-bottom: 24px;
+            background: linear-gradient(to right, #6dd5ed, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .content p {
+            font-size: 18px;
+            color: #ccc;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+        .info-box {
+            margin-top: 40px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .info-box div {
+            background: rgba(255,255,255,0.08);
+            border-radius: 12px;
+            padding: 24px;
+            width: 200px;
+            text-align: center;
+        }
+        .info-box h3 { color: #a78bfa; margin-bottom: 8px; }
+        .info-box p { font-size: 14px; color: #aaa; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="about.html">О нас</a>
+    </nav>
+    <div class="content">
+        <h1>О нас</h1>
+        <p>Этот проект создан как демонстрация простого статического сайта, размещённого с помощью GitHub Pages.</p>
+        <p>Две страницы, чистый HTML и CSS — ничего лишнего.</p>
+    </div>
+    <div class="info-box">
+        <div>
+            <h3>HTML</h3>
+            <p>Чистая разметка без фреймворков</p>
+        </div>
+        <div>
+            <h3>CSS</h3>
+            <p>Современные стили и градиенты</p>
+        </div>
+        <div>
+            <h3>GitHub Pages</h3>
+            <p>Бесплатный хостинг от GitHub</p>
+        </div>
+    </div>
+</body>
+</html>
